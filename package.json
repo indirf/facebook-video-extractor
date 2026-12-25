@@ -1,0 +1,19 @@
+{
+  "name": "facebook-video-extractor",
+  "version": "1.0.0",
+  "description": "Standalone Facebook video and Reels extractor engine (Node.js + TypeScript, no dependencies). Resolves public Facebook video, Reel and fb.watch links into direct HD and SD MP4 URLs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "main": "./src/facebook.ts",
+  "scripts": {
+    "example": "node examples/extract.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}
